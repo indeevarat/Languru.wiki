@@ -34,7 +34,7 @@ Receive valuable feedback on pronunciation, enhancing language proficiency with 
   </tr>
   <tr>
     <td align="center" valign="center">
-<img src="https://github.com/htmw/Languru/blob/main/documentation/Images/Indeevara.jpeg" height="300" width="225"><br>Indeevara Tadikonda- Developer<br>(<a href="mailto:it49412n@pace.edu">it49412n@pace.edu</a>)</td>
+<img src="https://github.com/htmw/Languru/blob/main/documentation/Images/Indeevara.jpeg" height="300" width="225"><br>Indeevara Tadikonda- Developer<br> Product Owner <br> (<a href="mailto:it49412n@pace.edu">it49412n@pace.edu</a>)</td>
     <td align="center" valign="center">
 <img src="https://github.com/htmw/Languru/blob/main/documentation/Images/NoelPortrait.jpg" height="300" width="225"><br>Noel Sam Routhu - FrontEnd Developer <br>(<a href="mailto:nr66642n@pace.edu">nr66642n@pace.edu</a>)</td>
   </tr>
